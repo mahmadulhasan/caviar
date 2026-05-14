@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Ballet:opsz@16..72&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+@import "tailwindcss";
+
+
+body{
+  margin: 0;
+  padding: 0;
+  background: white;
+  font-family: "IBM Plex Sans", sans-serif;  
+}
+
+
+.ballet {
+  font-family: "Ballet", cursive;
+}
+
+
+.ibm{
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.aref{
+  font-family: "Aref Ruqaa", serif;
+}
+
+.navtext{
+  color: black;
+  mix-blend-mode: difference;
+}
